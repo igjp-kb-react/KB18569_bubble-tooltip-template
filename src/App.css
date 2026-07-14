@@ -1,0 +1,11 @@
+.chart-container {
+  width: 600px;
+  height: 600px;
+  flex-grow: 1;
+  flex-basis: 0;
+}
+
+.chart-container > * {
+  height: 100%;
+  width: 100%;
+}
